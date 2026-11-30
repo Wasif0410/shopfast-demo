@@ -47,7 +47,7 @@ You get a tour of how the shop works, a health check with every problem at its e
   <img alt="A fix prompt for the N+1 query" src="docs/fix-prompt.png" width="760">
 </p>
 
-Want to skip ahead? The finished tour of this repo ships as the code sample in /visualize-anything:
+Want to skip ahead? [Open the finished tour of this repo in your browser](https://visualize-anything-app.vercel.app/#/learn), no install needed. It also ships as the code sample in /visualize-anything:
 
 ```sh
 git clone https://github.com/Wasif0410/Visualize-anything
